@@ -1,0 +1,32 @@
+.reply {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .reply textarea {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #fff;
+    resize: vertical;
+    min-height: 80px;
+    margin-bottom: 10px;
+  }
+  
+  .reply button {
+    align-self: flex-end;
+    background-color: #1da1f2;
+    border: none;
+    border-radius: 20px;
+    color: #fff;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .reply button:hover {
+    background-color: #0d95e8;
+  }
+  

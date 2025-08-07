@@ -1,0 +1,77 @@
+O Użytkowniku : Zmiana emaila , hasła i nazwy użytkownika , Wgrywanie zdjęcia (token z backendu) OK!! .
+
+Problem z komentażami. OK!!
+
+Dodanie możliwości postowanie obrazków . OK!! 
+            Obrazy do main post. OK!!
+            Dodanie Loga, OK !! 
+            Przenież fetchUserInfo do Helper z UserProfilie, OK !! 
+            Dodanie User Image do Hedera, OK !!
+            Obrazki użytkownika, OK !! 
+            Dodanie Banerów forów, OK !!
+            Dodanie Miniatury forów, OK !!
+
+
+Przeniesienie settings, profils and logout do urzytkownika. OK!! 
+            
+Dodanie Forów użytkownika z boku, OK!! 
+
+Ulepszenie widoku forum, OK!!
+
+Forum dodanie opcji do wyboru searchu od najnowszego, OK!!
+
+Usunąć email z forum, OK!!
+
+Naprawa LoadMore, OK!!
+
+Poprawa banner z forum, OK!!
+
+Forum dla niezalogowanych, OK!!
+
+Sesja : Automatyczne wylogowywani przy unauthorized return, OK!!
+
+Dodanie szukania  forów, OK!! 
+
+Poprawki frontendu:
+    obsługa błędów w każdym fetch OK!!,
+    globalna obsługa błędów OK!!,
+
+Poprawki backend: 
+    - Globalna obsługa błędów, OK!!
+    - loggowanie Seriolog, OK!!
+    - Obsługa błędnych JWT, OK!!
+    - Dodanie MemoryCache, OK!!
+
+Czyszczenie kodu backend, OK!!
+
+Testy Jednostkowe backendu:
+    -Forums, OK!!
+    -Comments, OK!!
+    -Posts, OK!!
+    -Images, OK!!
+    -Auth, OK!!
+
+isOwner w Post i Comments w backendzie, OK!!
+
+Update/delete Post z frontu, OK!!
+
+Update/delete Comment z frontu, OK!!
+
+Dodanie nazwy użytkownika do Commentu, OK!!
+
+Dodać obsługę refresh token do frontendu, OK!!
+
+Ogarnięcie banera, OK!!
+
+Remove z forum, OK !!
+
+Poprawa frontu: 
+    -poprawa urlu z fetchów (.env), OK!! 
+
+Poprawa User Image Name, OK!!
+
+testy backend (czy ok), OK!!!
+
+Przeładowanie komponentów po dodaniu komentarza, OK!!
+
+Azure . 

@@ -1,0 +1,3 @@
+interface ImagePath{
+    imagePath: string
+}

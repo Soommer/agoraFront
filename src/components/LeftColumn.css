@@ -1,0 +1,32 @@
+.left-column {
+    width: 250px;
+    background-color: #222;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 60px; 
+    left: 0;
+    height: calc(100vh - 60px); 
+    box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    overflow-y: auto;
+  }
+  
+  .left-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .left-column li {
+    padding: 10px 0;
+    border-bottom: 1px solid #444;
+  }
+  
+  .left-column li:hover {
+    background-color: #333;
+    cursor: pointer;
+  }
+  
+  
+  
