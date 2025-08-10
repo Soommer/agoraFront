@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './AddPost.css';
-import AddPostInteface from '../interfaces/AddPostInterface';
-import { logout } from '../helper/logout';
+import AddPostInteface from '../../interfaces/AddPostInterface';
+import { logout } from '../../helper/logout';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 interface AddPostProps {
@@ -102,13 +102,13 @@ const AddPost: React.FC<AddPostProps> = ({ forumId, onPostAdded }) => {
 
   return (
     <div className="add-post">
-      <h2>Add a New Post</h2>
+      <h2>Dodaj post</h2>
       {error && <div className="error">{error}</div>}
-      {success && <div className="success">Post added successfully!</div>}
+      {success && <div className="success">Dodano.</div>}
 
       <form>
         <div className="form-group">
-          <label htmlFor="title">Title:</label>
+          <label htmlFor="title">tytuł:</label>
           <input
             type="text"
             id="title"
@@ -119,7 +119,7 @@ const AddPost: React.FC<AddPostProps> = ({ forumId, onPostAdded }) => {
         </div>
 
         <div className="form-group">
-          <label htmlFor="body">Body:</label>
+          <label htmlFor="body">post:</label>
           <textarea
             id="body"
             value={body}
@@ -129,7 +129,7 @@ const AddPost: React.FC<AddPostProps> = ({ forumId, onPostAdded }) => {
         </div>
 
         <div className="form-group">
-          <label htmlFor="image">Image (optional):</label>
+          <label htmlFor="image">zdjęcie (opcjonalne):</label>
           <input
             type="file"
             id="image"
@@ -139,7 +139,7 @@ const AddPost: React.FC<AddPostProps> = ({ forumId, onPostAdded }) => {
         </div>
 
         <button type="button" onClick={handleSubmit}>
-          Submit
+          Dodaj
         </button>
       </form>
     </div>

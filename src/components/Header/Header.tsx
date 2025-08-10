@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import "./Header.css";
-import { fetchUserInfo } from "../helper/fetchUserInfo";
+import { fetchUserInfo } from "../../helper/fetchUserInfo";
 import { useNavigate } from "react-router-dom";
-import isUserLogged from '../helper/auth';
+import isUserLogged from '../../helper/auth';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 const Header: React.FC = () => {
@@ -11,7 +11,7 @@ const Header: React.FC = () => {
   const [isLoggedIn, setIsLoggedIn] = useState<boolean>(false);
   const [searchQuery, setSearchQuery] = useState<string>(""); // Stan dla wyszukiwania
   const [searchResults, setSearchResults] = useState<GetSearchResoults[]>([]); // Stan dla wyników wyszukiwania
-  const [isSearching, setIsSearching] = useState<boolean>(false); // Czy trwa wyszukiwanie
+  const [isSearching, setIsSearching] = useState<boolean>(false); 
 
   interface UserImage {
     image: string;
@@ -128,9 +128,9 @@ const Header: React.FC = () => {
         {menuOpen && (
           <div className="user-menu">
             <ul>
-              <li onClick={navigateToUserProfile}>Profile</li>
+              <li onClick={navigateToUserProfile}>Profil</li>
               {isLoggedIn ? (
-                <li onClick={logoutUser}>LoggOut</li>
+                <li onClick={logoutUser}>Wyloguj</li>
               ) : (
                 <li onClick={navigateToLogin}>Login</li>
               )}

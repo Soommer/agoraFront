@@ -71,7 +71,7 @@ const Login: React.FC = () => {
           />
         </div>
         <div className="form-group">
-          <label htmlFor="password">Password</label>
+          <label htmlFor="password">Hasło</label>
           <input
             type="password"
             id="password"
@@ -83,7 +83,7 @@ const Login: React.FC = () => {
         {error && <p style={{ color: 'red' }}>{error}</p>}
         <button type="submit" className="login-button">Login</button>
         <div className='register-redirect'>
-            <b onClick={reddirectToRegister}>Dont have a account, Register.</b>
+            <b onClick={reddirectToRegister}>Utwórz Konto.</b>
       </div>
       </form>
 

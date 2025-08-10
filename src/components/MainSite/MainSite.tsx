@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import './Content.css';
-import MainSitePost from './MainSitePost';
+import '../Content.css';
+import MainSitePost from '../MainSitePost';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 

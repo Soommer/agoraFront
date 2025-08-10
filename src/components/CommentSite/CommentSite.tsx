@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import MainPost from "./MainPost";
-import Comment from "./Comment";
-import './Content.css';
+import MainPost from "../MainPost/MainPost";
+import Comment from "../Comment/Comment";
+import '../Content.css';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 

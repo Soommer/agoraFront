@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import './ForumBanner.css';
 import { useNavigate } from 'react-router-dom';
-import { joinForum } from '../helper/joinForum';
-import { removeFromForum } from '../helper/removeFromForum';
+import { joinForum } from '../../helper/joinForum';
+import { removeFromForum } from '../../helper/removeFromForum';
+
 
 
 const ForumBanner: React.FC<ForumInterface> = ({ id, name, descryption, users, bannerUrl, miniatureUrl, createdAt, isInForum }) => {
@@ -42,16 +43,16 @@ const ForumBanner: React.FC<ForumInterface> = ({ id, name, descryption, users, b
           <h1 className="forum-name">{name}</h1>
           <p className="description">{descryption}</p>
           <div className="meta-info">
-            <span className="user-number">{users} members</span>
-            <span className="created-date">Created on {createdAt.slice(0,10).replace(/-/g, "/")}</span>
+            <span className="user-number">{users} Użytkowników</span>
+            <span className="created-date">Utworzono {createdAt.slice(0,10).replace(/-/g, "/")}</span>
           </div>
           <div className="button-list">
             {isInForum ? (
-              <button id="remove-button" onClick={removeUserFromForum}>Remove</button>
+              <button id="remove-button" onClick={removeUserFromForum}>Wyjdz</button>
             ) : (
-              <button id="join-button" onClick={joinToForum}>Join</button>
+              <button id="join-button" onClick={joinToForum}>Dołącz</button>
             )}
-            <button id="add-post" onClick={navigateToAddPost}>Add Post</button>
+            <button id="add-post" onClick={navigateToAddPost}>Dodaj Post</button>
           </div>
         </div>
       </div>

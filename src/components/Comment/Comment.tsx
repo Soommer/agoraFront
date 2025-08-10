@@ -1,8 +1,8 @@
 import React, {useState} from "react";
 import './Comment.css'
-import handleThumbs from "../helper/handleThumbs";
+import handleThumbs from "../../helper/handleThumbs";
 import { useNavigate } from 'react-router-dom';
-import EditPostModal from './modalEdit';
+import EditPostModal from '../ModalEdit/modalEdit';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 

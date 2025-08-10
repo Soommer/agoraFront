@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './UserProfile.css';
-import { fetchUserInfo } from '../helper/fetchUserInfo';
+import { fetchUserInfo } from '../../helper/fetchUserInfo';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 
@@ -204,15 +204,15 @@ const UserProfile: React.FC = () => {
           value={currentPassword}
           onChange={(e) => setCurrentPassword(e.target.value)}
         />
-        <button onClick={handleEmailChange}>Update Email</button>
+        <button onClick={handleEmailChange}>Zaktualizuj Email</button>
       </div>
       <div className="upload-photo main-post">
         <h2>Upload Photo</h2>
         <input type="file" accept="image/*" onChange={handlePhotoUpload} />
-        <button onClick={handleSubmitPhoto}>Submit Photo</button>
+        <button onClick={handleSubmitPhoto}>Zaktualizuj zdjęcię</button>
       </div>
       <div className="change-password main-post">
-        <h2>Change Password</h2>
+        <h2>Zmień hasło</h2>
         <input
           type="password"
           placeholder="New Password"
@@ -231,7 +231,7 @@ const UserProfile: React.FC = () => {
           value={currentPassword}
           onChange={(e) => setCurrentPassword(e.target.value)}
         />
-        <button onClick={handlePasswordChange}>Change Password</button>
+        <button onClick={handlePasswordChange}>Zmień hasło</button>
       </div>
     </div>
   );

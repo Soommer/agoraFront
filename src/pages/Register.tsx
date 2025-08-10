@@ -96,7 +96,7 @@ const Register: React.FC = () => {
           />
         </div>
         <div className="form-group">
-          <label htmlFor="password">Password</label>
+          <label htmlFor="password">Hasło</label>
           <input
             type="password"
             id="password"
@@ -106,7 +106,7 @@ const Register: React.FC = () => {
           />
         </div>
         <div className="form-group">
-          <label htmlFor="confirmPassword">Confirm Password</label>
+          <label htmlFor="confirmPassword">Potwierdz hasło</label>
           <input
             type="password"
             id="confirmPassword"
@@ -115,10 +115,10 @@ const Register: React.FC = () => {
             required
           />
         </div>
-        <button type="submit" className="register-button">Register</button>
+        <button type="submit" className="register-button">Utwórz konto</button>
         {error && <p style={{ color: 'red' }}>{error}</p>}
         <div className='login-redirect'>
-            <b onClick={reddirectToLogin}>Arleady have a account, Login.</b>
+            <b onClick={reddirectToLogin}>Zaloguj.</b>
         </div>
       </form>
     </div>

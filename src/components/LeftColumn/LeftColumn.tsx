@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import './LeftColumn.css';
 import { useNavigate } from 'react-router-dom';
-import { logout } from '../helper/logout';
+import { logout } from '../../helper/logout';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 
@@ -57,7 +57,7 @@ const LeftColumn: React.FC = () => {
   return (
     <div className="left-column">
       <ul>
-        <li onClick={navigateToHome}>Home</li>
+        <li onClick={navigateToHome}>Strona Główna</li>
         {forums.map((forum) => (
           <li onClick={() => goToForum(forum.forumId)} key={forum.forumId}>
             {forum.forumName}

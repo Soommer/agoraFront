@@ -25,9 +25,9 @@ const Reply: React.FC<ReplyProps> = ({ onSubmit }) => {
       <textarea
         value={reply}
         onChange={handleReplyChange}
-        placeholder="Write your reply..."
+        placeholder="Napisz swoją odpowiedz...."
       />
-      <button onClick={handleReplySubmit}>Submit</button>
+      <button onClick={handleReplySubmit}>Dodaj</button>
     </div>
   );
 };

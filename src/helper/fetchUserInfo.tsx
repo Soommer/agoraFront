@@ -13,7 +13,11 @@ export interface User {
     try {
       const userToken = localStorage.getItem("token");
       if(!userToken){
-        throw new Error("No token")
+         return {
+        name: "",
+        email: "",
+        image: "/assets/user.jpg",
+      };
       }
   
       const response = await fetch(`${apiUrl}/api/Auth`, {

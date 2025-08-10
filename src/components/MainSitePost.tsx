@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import './MainPost.css';
+import '../components/MainPost/MainPost.css';
 import { useNavigate } from 'react-router-dom';
 
 

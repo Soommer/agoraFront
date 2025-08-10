@@ -1,8 +1,8 @@
 import React from 'react';
-import Header from '../components/Header';
-import LeftColumn from '../components/LeftColumn';
+import Header from '../components/Header/Header';
+import LeftColumn from '../components/LeftColumn/LeftColumn';
 import './App.css';
-import MainSite from '../components/MainSite';
+import MainSite from '../components/MainSite/MainSite';
 
 const App: React.FC = () => {
 

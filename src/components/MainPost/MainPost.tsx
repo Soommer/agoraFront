@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import './MainPost.css';
-import Reply from './Replay';
-import handleThumbs from '../helper/handleThumbs';
+import Reply from '../Replay/Replay';
+import handleThumbs from '../../helper/handleThumbs';
 import { useNavigate } from 'react-router-dom';
-import EditPostModal from './modalEdit';
+import EditPostModal from '../ModalEdit/modalEdit';
 const apiUrl = import.meta.env.VITE_API_URL;
 
 

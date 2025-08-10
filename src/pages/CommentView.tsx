@@ -1,8 +1,8 @@
 import React from 'react';
-import Header from '../components/Header';
-import LeftColumn from '../components/LeftColumn';
+import Header from '../components/Header/Header';
+import LeftColumn from '../components/LeftColumn/LeftColumn';
 import './App.css';
-import CommentSite from '../components/CommentSite';
+import CommentSite from '../components/CommentSite/CommentSite';
 import { useParams } from 'react-router-dom';
 
 const CommentView: React.FC = () => {

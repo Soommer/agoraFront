@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import MainSitePost from './MainSitePost';
 import './Content.css';
-import ForumBanner from "./ForumBanner";
+import ForumBanner from "../components/ForumBanner/ForumBanner";
 const apiUrl = import.meta.env.VITE_API_URL;
 
 

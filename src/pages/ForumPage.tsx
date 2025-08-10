@@ -1,9 +1,9 @@
 import React from 'react';
-import Header from '../components/Header';
+import Header from '../components/Header/Header';
 import './App.css';
 import ForumMainSite from '../components/ForumMainSite';
 import { useParams } from 'react-router-dom';
-import LeftColumn from '../components/LeftColumn';
+import LeftColumn from '../components/LeftColumn/LeftColumn';
 
 const ForumPage: React.FC = () => {
     
